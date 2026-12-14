@@ -1,4 +1,7 @@
 1__MVC: Inicializado o projeto e insalado bibliotecas necessárias, comandos usados: 
 npm init -y
 npm install express express-handlebars mysql2 sequelize nodemon
+
 2__MODEL_CREATE: Criado a pasta Models e inicializado código e configurado junto ao index.js com as credenciais do banco de dados locais
+
+3__CONTROLLER CREATER: Criado o primeiro controller, no caso do model Taks.js, e também as views main e a pasta com a view "Create". Criado as primeiras rotas para home, e também para tasks, com aba geral '/' e de add '/add' ainda não funcional mas já podendo ter as primeiras caras pela url: localhost:3000/tasks/.
